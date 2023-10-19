@@ -61,6 +61,11 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 
 
 
+![image](https://github.com/C-Div-2023-24-Odd/Repo-09/assets/146916684/61224120-7114-4694-a17c-3940d0ea9770)
+
+
+
+
 
 <!--EndFragment-->
 </body>
