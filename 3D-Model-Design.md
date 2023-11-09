@@ -5,3 +5,5 @@
 ## WHEELS
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-09/assets/146916684/c79b38d5-1715-4608-8112-351eeae66657)
 ## RANGOLI DISPENSER
+![image](https://github.com/C-Div-2023-24-Odd/Repo-09/assets/145694327/9c1c56ac-ce2a-47fd-9ed1-1f99b5472466)
+## motor + rod + wheel
