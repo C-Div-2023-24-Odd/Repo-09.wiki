@@ -3,3 +3,5 @@
 ## MOTOR
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-09/assets/145694327/58a9223f-5911-40e7-a72b-672f83fc100d)
 ## WHEELS
+![image](https://github.com/C-Div-2023-24-Odd/Repo-09/assets/146916684/c79b38d5-1715-4608-8112-351eeae66657)
+## RANGOLI DISPENSER
