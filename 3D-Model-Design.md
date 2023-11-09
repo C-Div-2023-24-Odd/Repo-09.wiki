@@ -1,3 +1,5 @@
 ![Screenshot 2023-11-08 222651](https://github.com/C-Div-2023-24-Odd/Repo-09/assets/146916684/2cda9e88-a3c0-47e9-89ac-5951581092b2)
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-09/assets/145694327/057c178e-9019-49c6-8635-ccb95d002ef0)
 MOTOR
+![image](https://github.com/C-Div-2023-24-Odd/Repo-09/assets/145694327/58a9223f-5911-40e7-a72b-672f83fc100d)
+WHEELS
