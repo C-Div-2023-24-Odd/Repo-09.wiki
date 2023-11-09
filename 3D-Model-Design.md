@@ -7,3 +7,5 @@
 ## RANGOLI DISPENSER
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-09/assets/145694327/9c1c56ac-ce2a-47fd-9ed1-1f99b5472466)
 ## motor + rod + wheel
+![image](https://github.com/C-Div-2023-24-Odd/Repo-09/assets/146166586/9ad76910-db74-4cfd-9eb6-3bc73dc908c8)
+## SIDE BODY
