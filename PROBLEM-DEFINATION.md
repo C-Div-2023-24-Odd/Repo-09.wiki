@@ -73,6 +73,10 @@ SL NO | CONSTRAINT
 </body>
 </html>
 
+# PROBLEM DEFINATION 1.2
+
+Design a rangoli making device which should be automatic, should be able to make design flawlessly without any error, should be portable , should be able to handle 10 to 15 design continuously with getting heated , should be budget friendly and should be able to run on battery as well as while pluged.
+  
 # ESTABLISH FUNCTION
 
 <html>
