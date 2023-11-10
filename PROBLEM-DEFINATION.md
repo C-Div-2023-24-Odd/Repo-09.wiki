@@ -55,7 +55,7 @@ SL.NO | OBJECTIVE
 
 Design an automatic rangoli making machine, which is able to design rangoli accurately ,should be portable and should able to handle more than 10 design continuously.
  
-#ESTABLISH FUNCTION
+# ESTABLISH FUNCTION
 
 <html>
 <body>
