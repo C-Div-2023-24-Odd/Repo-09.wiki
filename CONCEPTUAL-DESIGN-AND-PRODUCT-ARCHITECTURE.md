@@ -47,6 +47,23 @@ DESIGN 3
 DESIGN 4
 
 ![image](https://github.com/C-Div-2023-24-Odd/Repo-09/assets/145694327/01e252ca-dba4-4c5f-bda7-44c07d88abe7)
+
+# SELECTION OF MEANS FOR EACH CONCEPTS
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
+-- | -- | -- | -- | --
+Movement (Wheels) | M1 | M1 | M3 | M2
+Rangoli Storage | M2 | M4 | M3 | M2
+Communication | M1,M2 | M4 | M1,M2 | M3
+Direction | M1,M2,M3,M4 | M1,M2,M3,M4 | M1,M2,M3,M4 | M1,M2,M3,M4
+
+<!--EndFragment-->
+</body>
+</html>
+
 # PUGH CHART
 
 <html>
