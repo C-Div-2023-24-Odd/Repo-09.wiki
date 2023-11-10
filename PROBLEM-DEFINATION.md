@@ -55,6 +55,24 @@ SL.NO | OBJECTIVE
 
 Design an automatic rangoli making machine, which is able to design rangoli accurately ,should be portable and should able to handle more than 10 design continuously.
  
+# IDENTIFY CONSTRAINTS
+
+<html>
+<body>
+<!--StartFragment-->
+
+SL NO | CONSTRAINT
+-- | --
+1 | machine should weight less than 5 kg
+2 | cost should not exceed more than 8000 rupees
+3 | range should atleast 3 meters
+4 | it should be able to store 3 to 4 colour
+5 | how much space should  it occupy?
+
+<!--EndFragment-->
+</body>
+</html>
+
 # ESTABLISH FUNCTION
 
 <html>
@@ -72,3 +90,4 @@ SL.NO | OBJECTIVE
 </body>
 </html>
 
+# 
