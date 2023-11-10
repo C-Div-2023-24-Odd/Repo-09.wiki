@@ -60,14 +60,15 @@ Design an automatic rangoli making machine, which is able to design rangoli accu
 <html>
 <body>
 <!--StartFragment-->
+
+SL.NO | OBJECTIVE
 -- | --
-1 | machine should weight less than 5 kg
-2 | cost should not exceed more than 8000 rupees
-3 | range should atleast 3 meters
-4 | it should be able to store 3 to 4 colour
+1 | machine should be easy to use
+2 | machine should be portable
+3 | machine should not weight more than 5 kg
+4 | machine should be automatic
 
 <!--EndFragment-->
 </body>
 </html>
-  
 
